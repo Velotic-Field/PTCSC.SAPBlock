@@ -2,7 +2,7 @@
 
 This ThingWorx building block retrieves data from an SAP NetWeaver Application Server for ABAP 7.52 using OData and ThingWorx Integration Runtime. It converts SAP responses into InfoTables and includes a mashup for viewing sales orders and business partners.
 
-[Release v1.0.0](https://github.com/Velotic-Field/PTCSC.SAPBlock/releases/tag/v1.0.0) ? [User manual](https://github.com/Velotic-Field/PTCSC.SAPBlock/releases/download/v1.0.0/PTCSC.SAPBlock_UserManual_V1.0.0_UserManual.docx)
+[Release v1.0.0](https://github.com/Velotic-Field/PTCSC.SAPBlock/releases/tag/v1.0.0) · [User manual](https://github.com/Velotic-Field/PTCSC.SAPBlock/releases/download/v1.0.0/PTCSC.SAPBlock_UserManual_V1.0.0_UserManual.docx)
 
 ## Requirements
 
